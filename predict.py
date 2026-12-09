@@ -5,7 +5,9 @@ Run the notebook first (it saves headline-sorter-model/), then: python predict.p
 
 from pathlib import Path
 
-from transformers import pipeline
+from transformers import logging, pipeline
+
+logging.disable_progress_bar()  # keep the output to the topic lines only
 
 # built from the location of this file, so the script works from any folder
 MODEL_DIR = Path(__file__).resolve().parent / "headline-sorter-model"

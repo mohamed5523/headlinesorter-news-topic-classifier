@@ -1,0 +1,6 @@
+.venv/
+headline-sorter-model/
+results/
+__pycache__/
+.ipynb_checkpoints/
+headlines.csv

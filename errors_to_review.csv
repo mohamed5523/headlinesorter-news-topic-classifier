@@ -1,0 +1,51 @@
+﻿text,true_label,predicted_label,confidence,error_type
+Retail sales in Alexandria jump 9% in October,Sports,Business,0.952,label noise
+Seoul exports rise 12% in January,Technology,Business,0.95,label noise
+Harbor Airlines reports 4% rise in quarterly profit,World,Business,0.949,label noise
+Shares of Kestrel Group fall 4% after weak sales,World,Business,0.948,label noise
+a young midfielder scores late winner as Lima United beat Dallas Wolves,World,Sports,0.948,label noise
+Lagos Lions reach tournament semi-final after penalty shoot-out,Technology,Sports,0.947,label noise
+Berlin Bears beat Paris Stars in the tournament final,World,Sports,0.946,label noise
+Zephyr Motors to cut four hundred jobs in Alexandria,Sports,Business,0.946,label noise
+Lagos Lions beat Perth Bulls in the league final,Health,Sports,0.946,label noise
+Tokyo Comets sign striker from Rome Giants on three-year deal,World,Sports,0.943,label noise
+Berlin Bears sign striker from Paris Stars on six-year deal,Technology,Sports,0.942,label noise
+Solara Energy opens new factory in Toronto,Sports,Business,0.942,label noise
+Zephyr Motors launches loan scheme for small firms in Lima,Health,Business,0.942,label noise
+Delta Pharma opens new factory in Madrid,Sports,Business,0.941,label noise
+Accra Eagles appoint new coach ahead of October season,World,Sports,0.939,label noise
+Inflation in Toronto slows to 5.5%,Health,Business,0.934,label noise
+The president of Madrid meets leaders to discuss climate talks,Sports,World,0.917,label noise
+The president of Seoul meets leaders to discuss border talks,Technology,World,0.916,label noise
+The mayor of Peru visits France to repair ties,Technology,World,0.914,label noise
+Pyramid Retail invests $80 million in language model research in Toronto,Technology,Business,0.908,ambiguous topic
+Thousands march in Lima over housing policy,Health,World,0.907,label noise
+Delta Pharma invests $1.2 billion in voice assistant research in Sydney,Technology,Business,0.901,ambiguous topic
+Kestrel Group unveils a faster laptop with twelve-day battery,Business,Technology,0.882,label noise
+Quanta Systems invests $15 million in language model research in Lagos,Technology,Business,0.88,ambiguous topic
+New translation tool from Brightwave understands Spanish,Business,Technology,0.878,label noise
+Engineers in Oslo build a home robot that runs on wind power,Health,Technology,0.872,label noise
+Kestrel Group shares rise after translation tool launch,Technology,Business,0.863,ambiguous topic
+Quanta Systems invests $1.2 billion in fraud detector research in Dubai,Technology,Business,0.861,ambiguous topic
+Nilecom invests $80 million in fraud detector research in Madrid,Technology,Business,0.859,ambiguous topic
+diabetes outbreak in Germany prompts ten new clinics,Technology,Health,0.859,label noise
+Kestrel Group app uses translation tool to spot flu early,Technology,Health,0.853,ambiguous topic
+UN sends asthma vaccines to Canada as cases rise,World,Health,0.834,ambiguous topic
+Nilecom app uses language model to spot heart disease early,Technology,Health,0.833,ambiguous topic
+UN sends heart disease vaccines to Canada as cases rise,World,Health,0.82,ambiguous topic
+Nilecom app uses fraud detector to spot malaria early,Technology,Health,0.811,ambiguous topic
+Sydney Sharks sign record sponsorship deal with Altura Bank,Sports,Business,0.811,ambiguous topic
+Brightwave app uses language model to spot flu early,Technology,Health,0.808,ambiguous topic
+UN sends malaria vaccines to Brazil as cases rise,World,Health,0.804,ambiguous topic
+UN sends malaria vaccines to Germany as cases rise,World,Health,0.802,ambiguous topic
+UN sends malaria vaccines to Nigeria as cases rise,World,Health,0.798,ambiguous topic
+Harbor Airlines app uses fraud detector to spot malaria early,Technology,Health,0.784,ambiguous topic
+Solara Energy shares rise after voice assistant launch,Technology,Business,0.779,ambiguous topic
+Delta Pharma buys naming rights to Seoul Tigers stadium in Toronto,Sports,Business,0.701,ambiguous topic
+Tokyo Comets sign record sponsorship deal with Pyramid Retail,Sports,Business,0.698,ambiguous topic
+Zephyr Motors buys naming rights to Madrid Rovers stadium in Lima,Sports,Business,0.616,ambiguous topic
+Berlin Bears sign record sponsorship deal with Kestrel Group,Sports,Business,0.582,ambiguous topic
+Nilecom buys naming rights to Berlin Bears stadium in Cairo,Sports,Business,0.543,ambiguous topic
+Madrid Rovers sign record sponsorship deal with Kestrel Group,Sports,Business,0.514,ambiguous topic
+Sanctions on Australia push oil prices higher,Business,World,0.456,ambiguous topic
+Brightwave buys naming rights to Tokyo Comets stadium in Alexandria,Business,Sports,0.456,ambiguous topic
